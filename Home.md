@@ -32,4 +32,12 @@ Designed appointment booking page
 Work Done:
 Improved appointment booking logic.
 # 31 march 2026
-The Project is Done
+Enhanced appointment booking functionality using JavaScript.
+Improved user interaction for selecting doctor and time slots.
+# 08 April 2026
+Testing of complete frontend system.
+Verified login, doctor list, and appointment booking flow.
+# 15 April 2026
+Testing of localStorage-based booking system completed.
+25 April 2026
+Final project completed using HTML, CSS, JavaScript, and localStorage.
