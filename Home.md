@@ -31,5 +31,3 @@ Designed appointment booking page
 # 25 March 2026
 Work Done:
 Improved appointment booking logic.
-# 31 Match 2026
-Work on bakend
